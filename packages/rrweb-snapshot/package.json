@@ -47,7 +47,7 @@
     "jsdom": "^16.4.0",
     "mocha": "^5.2.0",
     "puppeteer": "^1.15.0",
-    "rollup": "^0.66.4",
+    "rollup": "^4.60.2",
     "rollup-plugin-terser": "^3.0.0",
     "rollup-plugin-typescript": "^1.0.0",
     "ts-node": "^7.0.1",
